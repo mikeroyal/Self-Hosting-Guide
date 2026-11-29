@@ -7136,6 +7136,10 @@ commercially available industrial robot models that you can import, visualize, a
 
 [REST-assured](https://github.com/rest-assured/rest-assured) is a Java DSL for easy testing of REST services.
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework with ontology-guided extraction, source provenance, citation-aware governed answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; install the MCP server with `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 ## Contribute
 
 - [x] If would you like to contribute to this guide simply make a [Pull Request](https://github.com/mikeroyal/Self-Hosting-Guide/pulls).
