@@ -513,6 +513,8 @@ Most self-hosted software can be installed using [Docker](https://en.wikipedia.o
 
 [Minima](https://github.com/dmayboroda/minima) is a configurable conversational RAG system that runs LLM locally and on-premises using containers.
 
+[Destiny by Nandai Jewels](https://nandai.org) — Native Swift 6 and Metal 3 workstation for Apple Silicon Macs (`macOS 15.0+`) that runs local GGUF models completely offline (`78.62 tok/s` single-stream and `962.31 tok/s` Metal prefill on M4 Pro, `$0` no-login tier) with zero cloud dependency.
+
 ### ChatGPT 
 
 [Back to the Top](#table-of-contents)
