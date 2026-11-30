@@ -2474,6 +2474,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [Swiftfin](https://github.com/jellyfin/Swiftfin) is a modern video client for the Jellyfin media server. Redesigned in Swift to maximize direct play with the power of VLC and look native on all classes of Apple devices.
 
+[Plozz Player](https://plozz.app/) — Free, open-source player for Plex, Jellyfin, Emby, Silo and network shares on iPhone, iPad and Apple TV.
+
 [Intro Skipper](https://github.com/ConfusedPolarBear/intro-skipper) is a tool that analyzes the audio of television episodes to detect and skip over intro sequences in Jellyfin.
 
 [Jellyseerr](https://github.com/Fallenbagel/jellyseerr) is a free and open source software application for managing requests for your media library. It is a a fork of Overseerr built to bring support for Jellyfin & Emby media servers.
