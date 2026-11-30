@@ -2215,6 +2215,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [InvoicePlane](https://www.invoiceplane.com/) is a self-hosted open source application for managing your quotes, invoices, clients and payments.
 
+[ASC 606 Construction WIP & Surety CLI](https://github.com/hanzili/asc606-construction-wip-surety-cli) is an open-source, zero-dependency, offline Node.js CLI for ASC 606 construction WIP schedules (uninstalled stored materials carve-out, non-netted BIE/CIEB), ASC 605-35 loss accruals, Surety Job-Borrow Scorecards, and balanced $0.00 month-end journal entries.
+
 ### Collaboration & Synchronization
 
 [Back to the Top](#table-of-contents)
