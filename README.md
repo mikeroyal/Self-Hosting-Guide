@@ -243,6 +243,8 @@ Most self-hosted software can be installed using [Docker](https://en.wikipedia.o
 
 [Lima](https://github.com/lima-vm/lima) is a tool that launches Linux virtual machines with automatic file sharing and port forwarding (similar to WSL2), and [containerd](https://containerd.io/). It's a great free and open-source alternative for [Docker Desktop](https://www.docker.com/products/docker-desktop).
 
+[Alpine SecDB Container CVE MCP](https://github.com/theluckystrike/alpine-secdb-container-cve-mcp) is an open-source MCP server that queries live Alpine Linux SecDB container CVE feeds, fixed apk versions, and branch security posture with no API key.
+
 [Colima](https://github.com/abiosoft/colima) is a container runtimes on macOS (and Linux) with minimal setup.
 
 [Portainer Community Edition](https://github.com/portainer/portainer) is a lightweight service delivery platform for containerized applications that can be used to manage Docker, Swarm, Kubernetes and ACI environments. It is designed to be as simple to deploy as it is to use.
