@@ -1595,6 +1595,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [BounCA](https://bounca.org/) - is a personal SSL / Certificate Authority Key management tool. Create self-signed SSL certificates via your browser. 
 
+[quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed offline Python 3.10+ CLI and zero-egress local stdio MCP server for symlink-safe SHA-256/Ed25519 release manifest verification, exact-decimal .NET vs SQL Server rounding tie-outs, and multiset duplicate-row reconciliation.
+
 ### Troubleshooting
 
 [Back to The Top](#table-of-contents)
