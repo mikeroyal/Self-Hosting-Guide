@@ -2509,6 +2509,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [InfuseSync](https://github.com/firecore/InfuseSync) is a plugin for Emby and Jellyfin media servers that tracks all media changes to decrease sync times with Infuse clients. 
 
+[Native IPTV](https://nativetv.app/) is a native SwiftUI 4K HDR media player for Apple TV, iPhone, iPad, and Mac that connects directly to self-hosted Jellyfin (Quick Connect), Plex, Emby, SMB/NAS, WebDAV, FTP/DLNA, and legal M3U/XMLTV streams with an AVPlayer and FFmpeg 9/dav1d dual engine and zero third-party proxy servers.
+
 [InvidTUI](https://darkhz.github.io/invidtui/) is an invidious client, which fetches data from invidious instances and displays a user interface in the terminal, and allows for selecting and playing Youtube audio and video.
 
 [Polaris](https://github.com/agersant/polaris) is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device. Polaris works by streaming music directly from your computer (or cloud server), without uploading it to a third-party.
