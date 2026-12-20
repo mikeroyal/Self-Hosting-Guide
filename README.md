@@ -1817,6 +1817,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [UnifiedPush](https://unifiedpush.org/) is a set of specifications and tools that lets the user choose how push notifications are delivered. All in a free and open source way.
 
+[Beepo](https://beepo.dev/) is a hosted tool that turns webhooks, curl one-liners and script output from your servers into push notifications on your phone, grouped into chats with action buttons. Free tier, nothing to self-host.
+
 ### RSS
 
 [Back to the Top](#table-of-contents)
