@@ -513,6 +513,8 @@ Most self-hosted software can be installed using [Docker](https://en.wikipedia.o
 
 [Minima](https://github.com/dmayboroda/minima) is a configurable conversational RAG system that runs LLM locally and on-premises using containers.
 
+[ClickHouse Loom](https://github.com/ClickHouse/loom) is an open-source, self-hosted context plane for coding agents built on ClickHouse. It links shared memory, code indexing, and docs to code symbols, supports MCP along with Python and TypeScript SDKs, and runs via Docker, Kubernetes Helm, chDB embedded Keeper, or the no-Docker Loom Lite package.
+
 ### ChatGPT 
 
 [Back to the Top](#table-of-contents)
