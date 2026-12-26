@@ -1532,6 +1532,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [PiKVM](https://github.com/pikvm/pikvm) is a very simple and fully functional Raspberry Pi-based KVM over IP.
 
+[Rigel](https://github.com/emmgr23/NanoKVM-Go) is an open-source firmware for the Sipeed NanoKVM Go+ KVM over IP, with a base layer that restarts the device when it freezes at start-up, a new touchscreen and web interface, macros, screen OCR and extra virtual USB drives.
+
 [Firezone](https://firezone.dev/) is a self-hosted WireGuard®-based VPN server and Linux firewall.
 
 [Monoid](https://github.com/monoid-privacy/monoid) is an open-source suite of tools for automating data privacy.
