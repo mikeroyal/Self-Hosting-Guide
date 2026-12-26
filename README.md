@@ -449,6 +449,8 @@ Most self-hosted software can be installed using [Docker](https://en.wikipedia.o
 
 [Nginx](https://nginx.org/) - Reverse proxy, load balancer, HTTP cache, and web server.
 
+[NoctHost Caddyfile Generator](https://nocthost.com/tools/caddyfile-generator) - Free browser-based Caddyfile reverse proxy and automatic HTTPS configuration generator for self-hosted web services.
+
 [uWSGI](https://github.com/unbit/uwsgi/) - The uWSGI project aims at developing a full stack for building hosting services.
 
 **Web Performance**
