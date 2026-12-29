@@ -3482,6 +3482,8 @@ Also, I recommend using **[Intel® QuickAssist Technology (Intel® QAT)](https:/
   CasaOS
 </h2>
 
+[Unraid OS](https://unraid.net/) is a commercial server operating system for managing network storage, Docker containers and virtual machines through a web interface. See the [Unraid documentation](https://docs.unraid.net/) and [Setting up WireGuard on Unraid](#setting-up-wireguard-on-unraid).
+
 [TrueNAS® CORE](https://www.truenas.com/truenas-core/) is the world's most popular storage OS because it gives you the power to build your own professional-grade storage system to use in a variety of data-intensive applications without any software costs. It's based on FreeBSD and Linux, using the OpenZFS file system. 
 
 <h2 align="center">
