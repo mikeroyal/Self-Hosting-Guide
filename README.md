@@ -5334,7 +5334,7 @@ Networking works by piggybacks on a number of different protocols on top of each
 
 [Enable OpenShift Virtualization on Red Hat OpenShift](https://developers.redhat.com/blog/2020/08/28/enable-openshift-virtualization-on-red-hat-openshift/)
 
-[YAML basics in Kubernetes](https://developer.ibm.com/technologies/containers/tutorials/yaml-basics-and-usage-in-kubernetes/)
+[Describing Kubernetes objects with YAML](https://kubernetes.io/docs/concepts/overview/working-with-objects/)
 
 [Elastic Cloud on Kubernetes](https://www.elastic.co/elastic-cloud-kubernetes)
 
@@ -5352,13 +5352,13 @@ Networking works by piggybacks on a number of different protocols on top of each
 
 [Using Ansible in a Cloud-Native Kubernetes Environment](https://www.ansible.com/blog/how-useful-is-ansible-in-a-cloud-native-kubernetes-environment)
 
-[Managing Kubernetes (K8s) objects with Ansible](https://docs.ansible.com/ansible/latest/collections/community/kubernetes/k8s_module.html)
+[Managing Kubernetes objects with Ansible's kubernetes.core.k8s module](https://docs.ansible.com/ansible/latest/collections/kubernetes/core/k8s_module.html)
 
 [Setting up a Kubernetes cluster using Vagrant and Ansible](https://kubernetes.io/blog/2019/03/15/kubernetes-setup-using-ansible-and-vagrant/)
 
 [Running MongoDB with Kubernetes](https://www.mongodb.com/kubernetes)
 
-[Kubernetes Fluentd](https://docs.fluentd.org/v/0.12/articles/kubernetes-fluentd)
+[Collecting Kubernetes logs with a Fluentd DaemonSet](https://docs.fluentd.org/container-deployment/kubernetes)
 
 [Understanding the new GitLab Kubernetes Agent](https://about.gitlab.com/blog/2020/09/22/introducing-the-gitlab-kubernetes-agent/)
 
@@ -5370,7 +5370,7 @@ Networking works by piggybacks on a number of different protocols on top of each
 
 [Kubernetes Tutorials from Pulumi](https://www.pulumi.com/docs/tutorials/kubernetes/)
 
-[Kubernetes Playground by Katacoda](https://www.katacoda.com/courses/kubernetes/playground)
+[Learn Kubernetes Basics: deploy, scale and update an application](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
 
 [Scalable Microservices with Kubernetes course from Udacity ](https://www.udacity.com/course/scalable-microservices-with-kubernetes--ud615)
 
