@@ -3260,6 +3260,8 @@ Home Assistant integrations. Credit: [Home Assistant](https://www.home-assistant
 
 [LinuxGSM (Linux Game Server Managers)](https://linuxgsm.com/) is a command-line tool for quick, simple deployment and management of Linux dedicated game servers.
 
+[Docker Minecraft Server](https://github.com/itzg/docker-minecraft-server) runs Minecraft Java Edition servers in Docker. Its [Docker Compose quick start](https://docker-minecraft-server.readthedocs.io/en/latest/#using-docker-compose) shows how to launch a server and persist world data across container updates.
+
 [Cartridge](https://github.com/unclebacon-live/cartridge) is a self-hosted game library made with Laravel + Vue.js.
 
 **Cartridge Features**
