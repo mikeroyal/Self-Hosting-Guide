@@ -63,6 +63,7 @@
        * [Notifications](#Notifications)
        * [RSS](#RSS)
        * [Websites/Blogs](#WebsitesBlogs)
+       * [Hosting Panels](#hosting-panels)
        * [Social](#Social)
        * [Nostr](#nostr)
        * [iMessage](#imessage)
@@ -1878,6 +1879,12 @@ Minio's test-server called "play" is already configured in the default client, y
 [WriteFreely](https://writefreely.org/) is an open source platform for building a writing space on the web.
 
 [Sandstorm](https://sandstorm.io/) is an open source project built by a community of volunteers with the goal of making it really easy to run open source web applications.
+
+### Hosting Panels
+
+[Back to the Top](#table-of-contents)
+
+[AlternC](https://github.com/AlternC/AlternC) provides a Debian-based control panel for managing multiple users, websites, domains and email accounts on a shared server.
 
 [YunoHost](https://yunohost.org/) is a Debian-based distribution which strives to make it easy to quickly set up a server and host web applications.
 
