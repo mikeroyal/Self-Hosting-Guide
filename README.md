@@ -890,7 +890,13 @@ Nexcloud Hub
 
 </p>
 
-[MinIO](https://min.io/download) is a High Performance Object Storage released under GNU Affero General Public License v3.0. It is API compatible with [Amazon S3 cloud storage service](https://aws.amazon.com/s3/). Use MinIO to build high performance infrastructure for machine learning, analytics and application data workloads. It's one of the fastest object storage platforms globally, with a read/write speed of **183GB/s-171GB/s** if you use standard hardware. It can function as the main storage tier for many workloads like **Spark, TensorFlow, Presto, Hadoop HDFS, and H2O.**
+> [!WARNING]
+> The [MinIO maintainers](https://github.com/minio/minio#readme) have ended maintenance of the open-source server. The [download page](https://min.io/download) now offers AIStor. The legacy commands below apply to the original MinIO server and may no longer work.
+
+MinIO is an [Amazon S3](https://aws.amazon.com/s3/)-compatible object storage server released under the GNU AGPL v3.0.
+
+<details>
+<summary>Legacy MinIO installation and client examples</summary>
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/45159366/219937492-d47107b5-d2c3-4746-a133-cbdac97fa379.png">
@@ -1041,6 +1047,8 @@ Minio's test-server called "play" is already configured in the default client, y
 **If you want to test something larger out you could try uploading your entire Downloads photo, and then you should use the --recursive flag to make sure nothing's missed:**
 
 ```# mc cp --recursive ~/Downloads/IMG_2016120-25.jpg myminio/photos```
+
+</details>
 
 ### Databases
 
@@ -1679,7 +1687,7 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [Autorestic](https://github.com/cupcakearmy/autorestic) is a wrapper around the amazing restic. While being amazing the restic cli can be a bit overwhelming and difficult to manage if you have many different locations that you want to backup to multiple locations. 
 
-[MinIO](https://min.io/) is a high performance object storage tool that provides the world's fastest object storage server. With READ/WRITE speeds of 325 GiB/s and 165 GiB/s on standard hardware with default parity (EC:4), object storage can operate as the primary storage tier for a diverse set of workloads ranging from Spark, Presto, TensorFlow.
+[MinIO](https://github.com/minio/minio#readme) is an S3-compatible object storage server. **The open-source server is no longer maintained.** See [MinIO Object Storage](#minio-object-storage) for legacy setup notes.
 
 [Greyhole](https://www.greyhole.net/) is a tool that uses Samba to create a storage pool of all your available hard drives (whatever their size, however they are connected), and allows you to create redundant copies of the files you store, in order to prevent data loss when part of your hardware fails.
 
