@@ -477,6 +477,8 @@ Most self-hosted software can be installed using [Docker](https://en.wikipedia.o
 
 [ollama](https://ollama.ai/) is a tool to get up and running with Llama 2 and other large language models locally.
 
+[Open WebUI](https://github.com/open-webui/open-webui) provides a self-hosted chat interface for Ollama and OpenAI-compatible APIs. The [setup guide](https://docs.openwebui.com/getting-started/quick-start/) covers running the interface in Docker and connecting it to a model server.
+
 [LocalAI](https://localai.io/) is a self-hosted, community-driven, local OpenAI-compatible API. Drop-in replacement for OpenAI running LLMs on consumer-grade hardware with no GPU required. It's an API to run ggml compatible models: llama, gpt4all, rwkv, whisper, vicuna, koala, gpt4all-j, cerebras, falcon, dolly, starcoder, and many others.
  
 [Serge](https://github.com/serge-chat/serge) is a web interface for chatting with Alpaca through llama.cpp. Fully self-hosted & dockerized, with an easy to use API. 
