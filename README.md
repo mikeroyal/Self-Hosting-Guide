@@ -1344,7 +1344,7 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [Sshwifty](https://sshwifty-demo.nirui.org/) is a SSH and Telnet connector made for the Web. It can be deployed on your computer or server to provide SSH and Telnet access interface for any compatible (standard) web browser.
 
-[SSHrc](https://github.com/Russell91/sshrc) is a tool that sources ~/.sshrc on your local computer after logging in remotely.
+[sshrc](https://github.com/cdown/sshrc) sends your local `~/.sshrc` to the remote host and sources it for the SSH session. This lets you use personal aliases and shell settings on shared hosts without editing the remote user's shell configuration.
 
 [StormSSH](https://stormssh.readthedocs.org) is a command line tool to manage SSH connections.
 
