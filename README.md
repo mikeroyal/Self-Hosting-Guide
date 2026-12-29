@@ -1583,6 +1583,8 @@ Minio's test-server called "play" is already configured in the default client, y
 [Kippo](https://github.com/desaster/kippo) - A medium-interaction SSH honeypot, mostly used as a standalone SSH daemon with a configurable Filesystem sandbox.
 [OSSEC](http://ossec.net) - OSSEC is a HIDS that performs log analysis, FIM, rootkit detection, and much more.
 
+[Logto](https://github.com/logto-io/logto) - A [self-hosted identity provider](https://docs.logto.io/logto-oss/get-started-with-oss) for adding shared sign-in to applications using OpenID Connect and OAuth 2.1. It supports role-based access control and multi-tenant applications.
+
 [OSQuery](https://osquery.io/) - Query your servers status and info using a SQL like interface.
 
 [OPNsense](https://opnsense.org/) is an open source firewall and routing software developed by Deciso. It offers an integrated Netflow analyser without the need for additional plugins or tools, similar to what you may find in high-end commercial products.
