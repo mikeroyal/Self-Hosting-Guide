@@ -2493,6 +2493,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [MediaElch](https://github.com/Komet/MediaElch) is a MediaManager for Kodi. Information about Movies, TV Shows, Concerts and Music are stored as NFO files.
 
+[Mediary Scout](https://github.com/fancydirty/mediary-scout) — Organize movies and TV shows across cloud drives and stream them to a browser or an Emby-compatible player without mounting the drives.
+
 [tinyMediaManager](https://www.tinymediamanager.org/) is a media management tool written in Java/Swing. It is written to provide metadata for the Kodi Media Center (formerly known as XBMC), MediaPortal and Plex media server. 
 
 [FileBot](https://www.filebot.net/) is the ultimate tool for renaming and organizing your movies, TV shows and Anime. Match and rename media files against online databases, download artwork and cover images, fetch subtitles, write metadata, and more, all at once in matter of seconds.
