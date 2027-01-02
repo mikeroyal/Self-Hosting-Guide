@@ -687,6 +687,8 @@ Here, the demo loads Vicuna as 8 bit by default to save some GPU memory usage. B
 
 [Radarr](https://radarr.video/) - Radarr is an independent fork of Sonarr reworked for automatically downloading movies via Usenet and BitTorrent, à la Couchpotato. 
 
+[rbittorrent](https://rbt.lunarwerx.com/) — Fast Rust BitTorrent and Usenet (.nzb) client and self-hosted daemon with Sonarr/Radarr API compatibility (speaks both the qBittorrent Web API and SABnzbd API) and an MCP server. Proprietary; free for personal and non-profit use.
+
 [SickRage](https://www.sickrage.ca) - SickRage is an automatic Video Library Manager for TV Shows. Automatic torrent/nzb searching, downloading, and processing at the qualities you want. 
 
 [SiteInspector](https://www.getsiteinspector.com/) - Web-based tool for catching spelling errors, grammatical errors, broken links, and other errors on websites. 
