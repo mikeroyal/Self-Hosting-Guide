@@ -1212,6 +1212,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [Waypipe](https://gitlab.freedesktop.org/mstoeckl/waypipe/) is a proxy for Wayland clients. It forwards Wayland messages and serializes changes to shared memory buffers over a single socket. 
 
+[FineDot](https://finedot.app/) is a native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) for reaching a headless Mac mini or Mac Studio over LAN or Tailscale with 4:2:2 10-bit text clarity, up to 120 Hz smooth scrolling, selectable native IME, and direct end-to-end encryption without any account or cloud relay.
+
 ### Virtualization
 
 [Back to the Top](#table-of-contents)
