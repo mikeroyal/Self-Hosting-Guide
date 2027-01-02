@@ -1371,6 +1371,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [tinc](https://www.tinc-vpn.org/) - Distributed p2p VPN.
 
+[VPQN](https://github.com/augmentation-ai/VPQN) — Self-hosted hybrid post-quantum (`X25519MLKEM768`) mesh VPN and remote shell (AGPL-3.0, WireGuard/Tailscale compatible, `v0.3.0` / Go binaries `v0.2.1`; pre-external-audit software).
+
 ### LDAP
 
 [Back to The Top](#table-of-contents)
