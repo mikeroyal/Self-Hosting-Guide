@@ -2201,6 +2201,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [Nextcloud](http://nextcloud.com/) is a suite of enterprise client-server software for creating and using file hosting services. It offers an on-premise Universal File Access and sync platform with powerful collaboration capabilities and desktop, mobile and web interfaces. 
 
+[obop](https://obop.dev/) — Self-hosted ERP with CRM, quotes, invoicing and inventory. Docker Compose starts the app with PostgreSQL and sample data.
+
 [Odoo](https://www.odoo.com/) is a suite of open source business apps that cover all your company needs: CRM, eCommerce, accounting, inventory, point of sale, project management, etc.
 
 [Kanboard](https://kanboard.org/) is project management software that focuses on the Kanban methodology.
