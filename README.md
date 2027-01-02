@@ -2231,6 +2231,8 @@ Minio's test-server called "play" is already configured in the default client, y
 
 [FileBrowser](https://hub.docker.com/r/filebrowser/filebrowser) provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory.
 
+[Home Drive](https://github.com/PrateekShh99/home-drive) is a fast, minimal self-hosted file browser built with Rust and React (~1.5 MB RAM idle). It supports 4K HTTP Range video streaming with subtitles, ebook/comic bookshelves, folder blueprints, rclone cloud mounts, USB auto-discovery, and an installable mobile PWA.
+
 [Rsync](https://rsync.samba.org/) is a utility in the command line which enables users to transfer and synchronize files efficiently between a computer and an external hard drive in the entire connected network.
 
 [Warpinator](https://github.com/linuxmint/warpinator) is a free, open-source tool for sending and receiving files between computers that are on the same network. 
